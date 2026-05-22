@@ -1,5 +1,9 @@
 # 🌀 coru-agent
 
+```
+pip install koru && koru auto # I'm Coru Agent: just copy and paste into shell
+```
+
 > **AI-powered closed-loop refactor orchestration**
 > 
 > Building intelligent automation for large-scale code transformation across multi-repo workspaces.
